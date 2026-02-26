@@ -10,7 +10,6 @@ const client = new Client({
 });
 
 const TOKEN = process.env.TOKEN;
-const TOKEN = "MTQ3NjQ4Mjc4Mjg3NTIyMjA4OA.GpTc3o.HYwmNiaYsx0njJ-2g5aJRUXdyzftvfOb2anKk0";
 const CHANNEL_ID = "1464950181463195732";
 const ADD_ROLE_ID = "1464951039726714982";
 const REMOVE_ROLE_ID = "1464950275101036638";
@@ -39,5 +38,6 @@ client.on("messageCreate", async (message) => {
         message.reply("Roles updated.");
     }
 });
+
 
 client.login(TOKEN);
