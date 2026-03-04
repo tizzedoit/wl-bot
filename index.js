@@ -35,9 +35,10 @@ client.on("messageCreate", async (message) => {
             await member.roles.remove(REMOVE_ROLE_ID);
         }
 
-        message.reply("Roles updated.");
+        message.reply("Your Whitelisted Fly in the Life In Daygo");
     }
 });
 
 
 client.login(TOKEN);
+
